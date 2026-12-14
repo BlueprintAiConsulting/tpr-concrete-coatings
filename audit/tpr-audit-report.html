@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>TPR Concrete Coatings — Website, Google &amp; AI Search Checkup | Blueprint AI Consulting Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  @page {
+    size: 8.5in 11in;
+    margin: 0;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  :root {
+    --bp-ink: #05060B;
+    --bp-dark-bg: #0C1017;
+    --bp-dark-card: #151B26;
+    --bp-primary: #0080FF;
+    --bp-primary-deep: #2563EB;
+    --bp-cyan: #57CCFF;
+    --bp-light-text: #EAF0FB;
+    --bp-light-muted: #93ACC8;
+    --bp-fg: #14181F;
+    --bp-muted: #5B6475;
+    --bp-secondary: #F0F2F5;
+    --bp-border: #E1E4EA;
+    --bp-radius: 8px;
+  }
+
+  html, body {
+    width: 8.5in;
+    background: #FFFFFF;
+    color: var(--bp-fg);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-size: 9pt;
+    line-height: 1.42;
+  }
+
+  .page {
+    width: 8.5in;
+    height: 11in;
+    position: relative;
+    overflow: hidden;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  /* Official Blueprint Dark Nebula + Cyan Grid Header */
+  .bp-header {
+    background-color: var(--bp-ink);
+    background-image:
+      radial-gradient(circle at 86% 18%, rgba(0, 128, 255, 0.28), transparent 52%),
+      radial-gradient(circle at 14% 88%, rgba(87, 204, 255, 0.14), transparent 45%),
+      linear-gradient(to right, rgba(87, 204, 255, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(87, 204, 255, 0.055) 1px, transparent 1px),
+      linear-gradient(135deg, #05060B 0%, #0C1017 100%);
+    background-size: 100% 100%, 100% 100%, 22px 22px, 22px 22px, 100% 100%;
+    color: var(--bp-light-text);
+    padding: 20px 36px 18px 36px;
+    border-bottom: 3px solid var(--bp-primary);
+  }
+
+  .bp-header-compact {
+    padding: 14px 36px 13px 36px;
+  }
+
+  .brand-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .bp-header-compact .brand-row {
+    margin-bottom: 0;
+  }
+
+  .brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+  }
+
+  .brand-logo-inline {
+    height: 36px;
+    width: auto;
+    display: block;
+    filter: drop-shadow(0 0 10px rgba(0, 128, 255, 0.35));
+  }
+
+  .brand-badge-crest {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    border: 1px solid rgba(87, 204, 255, 0.45);
+    box-shadow: 0 0 14px rgba(0, 128, 255, 0.32);
+  }
+
+  .brand-name {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 10.5pt;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #FFFFFF;
+    text-transform: uppercase;
+  }
+
+  .brand-sub {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 6.7pt;
+    letter-spacing: 0.08em;
+    color: var(--bp-cyan);
+    text-transform: uppercase;
+    margin-top: 1px;
+  }
+
+  .header-right-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+  }
+
+  .header-pill {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 6.8pt;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bp-cyan);
+    background: rgba(0, 128, 255, 0.16);
+    border: 1px solid rgba(87, 204, 255, 0.38);
+    padding: 4px 10px;
+    border-radius: 6px;
+    box-shadow: 0 0 18px rgba(87, 204, 255, 0.14);
+  }
+
+  .header-slogan {
+    font-size: 7.2pt;
+    color: #B4CAE4;
+    letter-spacing: 0.01em;
+  }
+
+  .report-kicker {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 7.2pt;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bp-cyan);
+    margin-bottom: 3px;
+  }
+
+  .report-title {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 20.5pt;
+    font-weight: 700;
+    line-height: 1.14;
+    letter-spacing: -0.025em;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+  }
+
+  .client-meta-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    font-size: 7.7pt;
+    color: #CBD9EC;
+    padding-top: 8px;
+    border-top: 1px solid rgba(87, 204, 255, 0.22);
+  }
+
+  .client-meta-strip span strong {
+    color: #FFFFFF;
+    font-weight: 600;
+  }
+
+  .content {
+    padding: 16px 36px 13px 36px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1.5px solid var(--bp-dark-bg);
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 10.4pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--bp-dark-bg);
+  }
+
+  .section-tag {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 6.9pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--bp-primary);
+  }
+
+  /* Scorecard Strip */
+  .score-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .score-card {
+    background: var(--bp-secondary);
+    border: 1px solid var(--bp-border);
+    border-top: 3px solid var(--bp-primary);
+    border-radius: var(--bp-radius);
+    padding: 9px 10px;
+    break-inside: avoid;
+  }
+
+  .score-card.grade-f { border-top-color: #EF4444; background: #FEF2F2; border-color: #FECACA; }
+  .score-card.grade-dplus { border-top-color: #EA580C; background: #FFF7ED; border-color: #FED7AA; }
+  .score-card.grade-d { border-top-color: #D97706; background: #FFFBEB; border-color: #FDE68A; }
+  .score-card.grade-cminus { border-top-color: var(--bp-primary); background: #EFF6FF; border-color: #BFDBFE; }
+
+  .score-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+  }
+
+  .score-label {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 7.4pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--bp-fg);
+    line-height: 1.2;
+    max-width: 72%;
+  }
+
+  .grade-badge {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 13pt;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+    color: #FFFFFF;
+  }
+
+  .grade-f .grade-badge { background: #DC2626; }
+  .grade-dplus .grade-badge { background: #EA580C; }
+  .grade-d .grade-badge { background: #D97706; }
+  .grade-cminus .grade-badge { background: linear-gradient(135deg, #0080FF, #2563EB); }
+
+  .score-desc {
+    font-size: 7.5pt;
+    color: var(--bp-muted);
+    line-height: 1.32;
+  }
+
+  /* Executive Summary Box */
+  .exec-callout {
+    background: var(--bp-secondary);
+    border: 1px solid var(--bp-border);
+    border-left: 4px solid var(--bp-primary);
+    border-radius: 0 var(--bp-radius) var(--bp-radius) 0;
+    padding: 9px 13px;
+    font-size: 8.5pt;
+    color: var(--bp-fg);
+    line-height: 1.42;
+  }
+
+  .exec-callout strong {
+    color: var(--bp-dark-bg);
+  }
+
+  /* Finding Cards */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .card {
+    border: 1px solid var(--bp-border);
+    border-radius: var(--bp-radius);
+    padding: 10px 12px;
+    background: #FFFFFF;
+    break-inside: avoid;
+  }
+
+  .card-muted {
+    background: var(--bp-secondary);
+  }
+
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    gap: 6px;
+  }
+
+  .card-title {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 9pt;
+    font-weight: 700;
+    color: var(--bp-dark-bg);
+  }
+
+  .sev-pill {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 6.3pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 2px 6px;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .sev-crit { background: #FEE2E2; color: #991B1B; border: 1px solid #FCA5A5; }
+  .sev-high { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
+  .sev-med { background: #DBEAFE; color: #1E40AF; border: 1px solid #93C5FD; }
+  .sev-ok { background: #D1FAE5; color: #065F46; border: 1px solid #6EE7B7; }
+
+  .card p, .card li {
+    font-size: 8pt;
+    color: #2B3342;
+    line-height: 1.38;
+  }
+
+  .bullet-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .bullet-list li {
+    position: relative;
+    padding-left: 11px;
+  }
+
+  .bullet-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 4.5px;
+    height: 4.5px;
+    background: var(--bp-primary);
+    border-radius: 1.5px;
+  }
+
+  .mono {
+    font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 7.1pt;
+    background: #F0F2F5;
+    color: var(--bp-fg);
+    padding: 1px 4px;
+    border-radius: 4px;
+    border: 1px solid var(--bp-border);
+  }
+
+  /* Mobile Defect Band */
+  .mobile-box {
+    border: 1px solid #FCA5A5;
+    background: #FEF2F2;
+    border-radius: var(--bp-radius);
+    padding: 9px 12px;
+    break-inside: avoid;
+  }
+
+  .mobile-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 5px;
+  }
+
+  .mobile-item {
+    background: #FFFFFF;
+    border: 1px solid #FECACA;
+    border-radius: 6px;
+    padding: 7px 9px;
+  }
+
+  .mobile-item-title {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 8pt;
+    font-weight: 700;
+    color: #991B1B;
+    margin-bottom: 2px;
+  }
+
+  .mobile-item p {
+    font-size: 7.5pt;
+    color: var(--bp-muted);
+    line-height: 1.34;
+  }
+
+  /* Tables */
+  table.audit-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 7.8pt;
+    border: 1px solid var(--bp-border);
+    border-radius: var(--bp-radius);
+    overflow: hidden;
+  }
+
+  table.audit-table th {
+    background: var(--bp-dark-bg);
+    color: #FFFFFF;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 6.9pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    text-align: left;
+    padding: 6.5px 9px;
+    border-bottom: 2px solid var(--bp-primary);
+  }
+
+  table.audit-table td {
+    padding: 5.5px 9px;
+    border-bottom: 1px solid var(--bp-border);
+    color: #2B3342;
+    vertical-align: top;
+    line-height: 1.34;
+    background: #FFFFFF;
+  }
+
+  table.audit-table tr:nth-child(even) td {
+    background: var(--bp-secondary);
+  }
+
+  table.audit-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  table.audit-table td strong {
+    color: var(--bp-dark-bg);
+  }
+
+  /* Page 3 Showcase */
+  .showcase-split {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 13px;
+    align-items: start;
+  }
+
+  .browser-frame {
+    border: 1px solid #CBD5E1;
+    border-radius: var(--bp-radius);
+    overflow: hidden;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 14px rgba(12, 16, 23, 0.08);
+  }
+
+  .browser-bar {
+    background: var(--bp-dark-bg);
+    padding: 5.5px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    border-bottom: 1px solid #1E293B;
+  }
+
+  .browser-dots {
+    display: flex;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+
+  .browser-dots span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+  }
+
+  .browser-dots span:nth-child(1) { background: #FF5F56; }
+  .browser-dots span:nth-child(2) { background: #FFBD2E; }
+  .browser-dots span:nth-child(3) { background: #27C93F; }
+
+  .browser-url {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 6pt;
+    color: #CBD9EC;
+    background: #05060B;
+    border: 1px solid rgba(87, 204, 255, 0.22);
+    padding: 2px 7px;
+    border-radius: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .browser-img-wrap {
+    position: relative;
+    width: 100%;
+    background: var(--bp-ink);
+  }
+
+  .browser-img-wrap img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .browser-caption {
+    padding: 6.5px 10px;
+    background: var(--bp-secondary);
+    border-top: 1px solid var(--bp-border);
+    font-size: 7.3pt;
+    color: var(--bp-fg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .pillar-card {
+    background: var(--bp-secondary);
+    border: 1px solid var(--bp-border);
+    border-top: 3px solid var(--bp-primary);
+    border-radius: var(--bp-radius);
+    padding: 10px 11px;
+    break-inside: avoid;
+  }
+
+  .pillar-num {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 6.7pt;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--bp-primary);
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  .pillar-title {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 9.1pt;
+    font-weight: 700;
+    color: var(--bp-dark-bg);
+    margin-bottom: 5px;
+    line-height: 1.24;
+  }
+
+  .pillar-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .pillar-card li {
+    font-size: 7.7pt;
+    color: #2B3342;
+    padding-left: 10px;
+    position: relative;
+    line-height: 1.34;
+  }
+
+  .pillar-card li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 4px;
+    height: 4px;
+    background: #059669;
+    border-radius: 50%;
+  }
+
+  .cta-banner {
+    background-color: var(--bp-ink);
+    background-image:
+      radial-gradient(circle at 82% 25%, rgba(0, 128, 255, 0.25), transparent 55%),
+      linear-gradient(to right, rgba(87, 204, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(87, 204, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(135deg, #05060B 0%, #0C1017 100%);
+    background-size: 100% 100%, 18px 18px, 18px 18px, 100% 100%;
+    color: #FFFFFF;
+    border: 1.5px solid var(--bp-primary);
+    border-radius: var(--bp-radius);
+    padding: 13px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 0 22px rgba(0, 128, 255, 0.14);
+  }
+
+  .cta-title {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: 11.2pt;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 3px;
+  }
+
+  .cta-sub {
+    font-size: 7.9pt;
+    color: #CBD9EC;
+    line-height: 1.38;
+  }
+
+  .cta-banner .mono {
+    background: rgba(87, 204, 255, 0.14);
+    color: var(--bp-cyan);
+    border-color: rgba(87, 204, 255, 0.35);
+  }
+
+  .cta-contact-row {
+    margin-top: 6px;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 7pt;
+    color: var(--bp-cyan);
+    letter-spacing: 0.02em;
+  }
+
+  .cta-link-box {
+    background: linear-gradient(135deg, #0080FF, #2563EB);
+    color: #FFFFFF;
+    padding: 8px 13px;
+    border-radius: 6px;
+    text-align: right;
+    white-space: nowrap;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    flex-shrink: 0;
+  }
+
+  .cta-link-kicker {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 6.4pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #DBEAFE;
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .cta-link-url {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 7.1pt;
+    font-weight: 600;
+    color: #FFFFFF;
+  }
+
+  /* Page Footer */
+  .page-footer {
+    border-top: 1px solid var(--bp-border);
+    padding: 8px 36px 11px 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 7.1pt;
+    color: var(--bp-muted);
+    background: #FFFFFF;
+  }
+
+  .page-num {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-weight: 700;
+    color: var(--bp-dark-bg);
+    letter-spacing: 0.08em;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1 ==================== -->
+<section class="page">
+  <header class="bp-header">
+    <div class="brand-row">
+      <div class="brand-lockup">
+        <img class="brand-logo-inline" src="./brand/logo-inline.png" alt="Blueprint AI Consulting Co." />
+      </div>
+      <div class="header-right-stack">
+        <div class="header-pill">Free Business Checkup &bull; Central PA</div>
+        <div class="header-slogan">Smarter Systems. Stronger Presence. Strategic Growth for Your Business.</div>
+      </div>
+    </div>
+
+    <div class="report-kicker">Prepared Exclusively for Mark Tretter &amp; TPR Concrete Coatings</div>
+    <h1 class="report-title">Your Website, Google &amp; AI Search Checkup</h1>
+
+    <div class="client-meta-strip">
+      <span><strong>Website Checked:</strong> https://hiretprcc.com/</span>
+      <span><strong>Shop Address:</strong> 1152 Mae St - Pmb 245, Hummelstown, PA 17036</span>
+      <span><strong>Contact:</strong> (717) 566-4911 &bull; mark@hireTPRcc.com</span>
+      <span><strong>Service Area:</strong> Hershey &amp; Central PA</span>
+    </div>
+  </header>
+
+  <main class="content">
+    <div>
+      <div class="section-head">
+        <div class="section-title">01. Quick Report Card</div>
+        <div class="section-tag">How hiretprcc.com Scores Today</div>
+      </div>
+
+      <div class="score-grid">
+        <div class="score-card grade-f">
+          <div class="score-top">
+            <span class="score-label">Getting Quote Requests</span>
+            <span class="grade-badge">F</span>
+          </div>
+          <p class="score-desc">Your Free Estimate form is broken on both phones and computers, costing you real jobs every week.</p>
+        </div>
+        <div class="score-card grade-dplus">
+          <div class="score-top">
+            <span class="score-label">First Impression &amp; Trust</span>
+            <span class="grade-badge">D+</span>
+          </div>
+          <p class="score-desc">Your 5-star work and veteran-owned reputation are buried behind a generic template with missing photos.</p>
+        </div>
+        <div class="score-card grade-d">
+          <div class="score-top">
+            <span class="score-label">Showing Up on Google</span>
+            <span class="grade-badge">D</span>
+          </div>
+          <p class="score-desc">Missing page titles, unlabeled photos, and links sending visitors away from your site hurt your rankings.</p>
+        </div>
+        <div class="score-card grade-cminus">
+          <div class="score-top">
+            <span class="score-label">Showing Up in AI Search</span>
+            <span class="grade-badge">C-</span>
+          </div>
+          <p class="score-desc">ChatGPT and Google AI don&rsquo;t have clear details on your shop—and sometimes mix you up with a Midwest franchise.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="exec-callout">
+      <strong>The Bottom Line:</strong> You already have what most contractors spend years trying to build—a veteran-owned local business, ~5.0 stars across 37 Google reviews, a stronger 2-day floor install, and a 15-year warranty. Right now, <strong>hiretprcc.com isn&rsquo;t doing your work justice</strong>: the main Free Estimate form is unreadable, your 37 reviews disappear on computer screens, and Google doesn&rsquo;t get clear signals on where you work or what you install.
+    </div>
+
+    <div>
+      <div class="section-head">
+        <div class="section-title">02. Where Your Current Website Is Losing Leads</div>
+        <div class="section-tag">Checked on Computer &amp; iPhone</div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">Broken Free Estimate Form</span>
+            <span class="sev-pill sev-crit">Losing Jobs</span>
+          </div>
+          <ul class="bullet-list">
+            <li>On both the Home page and <span class="mono">/free-estimate</span>, the quote form shows a solid dark blue block on the left and invisible white-on-white boxes on the right where customers can&rsquo;t read what to type.</li>
+            <li>The form box is sized wrong and spills right over the bottom footer on phones and computers, stopping homeowners before they submit.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">Confusing Contact Page &amp; Broken Map</span>
+            <span class="sev-pill sev-crit">Extra Friction</span>
+          </div>
+          <ul class="bullet-list">
+            <li>The backup <span class="mono">/contact-us</span> form forces homeowners to click 3 separate legal checkboxes whose links send them off your website to <span class="mono">elfsight.com</span> instead of TPR.</li>
+            <li>The map on that page fails to load in the browser and just leaves an empty blank space.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">Your 37 Google Reviews Are Hidden</span>
+            <span class="sev-pill sev-high">Missed Trust</span>
+          </div>
+          <ul class="bullet-list">
+            <li>On desktop computers, the <span class="mono">"37 Reviews"</span> badge at the top of the page squashes flat and disappears completely so visitors never see it.</li>
+            <li>On phones, the review pill shows up without gold stars, making it blend in instead of grabbing a homeowner&rsquo;s eye right away.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">Missing Photo &amp; Cookie-Cutter Template</span>
+            <span class="sev-pill sev-high">Hurts Credibility</span>
+          </div>
+          <ul class="bullet-list">
+            <li>The About section (<span class="mono">"The TPR Flooring Experience"</span>) shows an empty red-outlined box where a crew or floor photo is supposed to be.</li>
+            <li>Top headlines sit inside clunky white boxes, service and blog cards look washed out (2 of 3 blog posts look almost blank), and the bottom advertises <span class="mono">Powered by UENI</span> + a Common Ninja badge.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-box">
+      <div class="card-head" style="margin-bottom: 2px;">
+        <span class="card-title" style="color: #991B1B;">How Your Site Looks on an iPhone (Where 70%+ of Homeowners Search)</span>
+        <span class="sev-pill sev-crit">Phone Problems</span>
+      </div>
+      <div class="mobile-grid">
+        <div class="mobile-item">
+          <div class="mobile-item-title">Buttons Blocking Your Words</div>
+          <p>Three big floating buttons sit locked on the right edge of the phone screen, covering up your headlines and text while customers scroll.</p>
+        </div>
+        <div class="mobile-item">
+          <div class="mobile-item-title">Hard-to-Tap Menu Buttons</div>
+          <p>The top menu button and quote icon are smaller than standard thumb size, and some titles run right up against the edge of the screen.</p>
+        </div>
+        <div class="mobile-item">
+          <div class="mobile-item-title">Can&rsquo;t Pinch-to-Zoom Photos</div>
+          <p>The phone settings actually lock out pinch-to-zoom, so a homeowner trying to zoom in to inspect your flake finishes can&rsquo;t do it.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <span>Blueprint AI Consulting Co. &bull; blueprintaiconsultingco.com &bull; York, PA &bull; Serving Central PA</span>
+    <span class="page-num">PAGE 01 / 03</span>
+  </footer>
+</section>
+
+<!-- ==================== PAGE 2 ==================== -->
+<section class="page">
+  <header class="bp-header bp-header-compact">
+    <div class="brand-row">
+      <div class="brand-lockup">
+        <img class="brand-badge-crest" src="./brand/blueprint-profile-badge.png" alt="Blueprint AI Consulting Co. Seal" />
+        <div>
+          <div class="brand-name" style="font-size: 9.5pt;">Blueprint AI Consulting Co.</div>
+          <div class="brand-sub">Section 02 &bull; Showing Up on Google &amp; AI Search</div>
+        </div>
+      </div>
+      <div class="header-pill">How Local Homeowners Find You</div>
+    </div>
+  </header>
+
+  <main class="content">
+    <div>
+      <div class="section-head">
+        <div class="section-title">03. Why Google Isn&rsquo;t Sending Enough Local Calls</div>
+        <div class="section-tag">Google Search Checkup</div>
+      </div>
+
+      <table class="audit-table">
+        <thead>
+          <tr>
+            <th style="width: 24%;">What We Checked</th>
+            <th style="width: 58%;">What&rsquo;s Happening on hiretprcc.com</th>
+            <th style="width: 18%;">Why It Matters</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Missing Page Headlines</strong></td>
+            <td>6 main pages (<span class="mono">/services</span>, <span class="mono">/contact-us</span>, <span class="mono">/about-us</span>, <span class="mono">/free-estimate</span>, <span class="mono">/blog</span>, <span class="mono">/reviews</span>) have no main page headline at all. Your Home page also has 7 empty hidden headings.</td>
+            <td><span class="sev-pill sev-crit">Hurts Rankings</span></td>
+          </tr>
+          <tr>
+            <td><strong>Unlabeled Floor Photos</strong></td>
+            <td><strong>12 out of 13</strong> photos on your Home page have no text descriptions behind them, so Google can&rsquo;t tell if a photo is a Hershey garage floor or blank concrete.</td>
+            <td><span class="sev-pill sev-high">Missed Searches</span></td>
+          </tr>
+          <tr>
+            <td><strong>Sending Visitors Off Your Site</strong></td>
+            <td>Clicking <span class="mono">Staff</span> in your top menu sends people away from <span class="mono">hiretprcc.com</span> over to a UENI web address (<span class="mono">tpr-concrete-coatings.ueniweb.com</span>), splitting up your Google credit.</td>
+            <td><span class="sev-pill sev-crit">Wastes Traffic</span></td>
+          </tr>
+          <tr>
+            <td><strong>Messy Page List for Google</strong></td>
+            <td>Behind the scenes, your site links to a giant shared UENI directory instead of just your shop, and carries two duplicate About pages with random numbers in the links.</td>
+            <td><span class="sev-pill sev-high">Confuses Google</span></td>
+          </tr>
+          <tr>
+            <td><strong>Too Little Info on Services</strong></td>
+            <td>Your Services page only has 53 words total. Your Epoxy Flake page repeats keywords in bold to look busy, and your blog only has 3 posts from early 2024 to mid-2025.</td>
+            <td><span class="sev-pill sev-high">Weak Authority</span></td>
+          </tr>
+          <tr>
+            <td><strong>Cut-Off Search Previews</strong></td>
+            <td>Google search descriptions run too long and get cut off mid-sentence, text-message/social preview cards are missing, and outdated tracking scripts slow down pages.</td>
+            <td><span class="sev-pill sev-med">Needs Cleanup</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <div class="section-head">
+        <div class="section-title">04. Showing Up in ChatGPT &amp; Google AI</div>
+        <div class="section-tag">How Homeowners Search Today</div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-muted">
+          <div class="card-head">
+            <span class="card-title">Missing Business Info for Google &amp; AI</span>
+            <span class="sev-pill sev-crit">Needs Setup</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Your behind-the-scenes Google Maps business code drops in a broken text ID (<span class="mono">"ChIJS2UYJGmvKCURsBGCBnkFdXk"</span>) instead of a real clickable web link, so search tools can&rsquo;t connect the dots.</li>
+            <li>Your site is missing the hidden Q&amp;A, review counts, and service details that Google and AI assistants read first when recommending contractors.</li>
+            <li>It doesn&rsquo;t clearly list every town you cover: <strong>Hershey, Hummelstown, Harrisburg, Palmyra, Mechanicsburg, Camp Hill, and Lebanon</strong> (Dauphin, Lebanon &amp; Cumberland Counties).</li>
+          </ul>
+        </div>
+
+        <div class="card card-muted">
+          <div class="card-head">
+            <span class="card-title">AI Mixing Up &ldquo;TPR&rdquo; with &ldquo;TSR&rdquo;</span>
+            <span class="sev-pill sev-high">Brand Mix-Up</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Because your website doesn&rsquo;t clearly spell out who you are, ChatGPT and AI tools sometimes confuse <strong>TPR Concrete Coatings</strong> (Hummelstown, PA) with <strong>TSR Concrete Coatings</strong>—a Midwest franchise with unrelated complaints.</li>
+            <li>There is no clear Q&amp;A explaining PA winter road salt damage, mechanical diamond grinding vs. acid washing, or why your <strong>2-day deep-bond epoxy + UV polyaspartic system</strong> beats rushed 1-day coatings.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-head">
+        <div class="section-title">05. How You Stack Up Against Local Competitors</div>
+        <div class="section-tag">Your Craft vs. Their Marketing</div>
+      </div>
+
+      <table class="audit-table">
+        <thead>
+          <tr>
+            <th style="width: 24%;">What Customers Look For</th>
+            <th style="width: 26%;">Current hiretprcc.com</th>
+            <th style="width: 50%;">Top Local Competitors (Stronghold Floors, Garage Champs, Spartic)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Explaining PA Winter Protection</strong></td>
+            <td>Short template blurbs (53 words on Services); doesn&rsquo;t explain salt or freeze damage.</td>
+            <td>Full pages explaining moisture barriers, diamond grinding prep, and why their floors survive harsh PA winter road salt.</td>
+          </tr>
+          <tr>
+            <td><strong>Selling Your 2-Day Quality Edge</strong></td>
+            <td>Mentions 2-day install briefly without explaining why it bonds deeper and lasts longer.</td>
+            <td>Clear comparison charts turning curing time and coating thickness into proof of higher quality over cheap 1-day crews.</td>
+          </tr>
+          <tr>
+            <td><strong>Winning Google &amp; AI Picks</strong></td>
+            <td>No FAQ section, broken Maps link behind the scenes, hidden 37-review count.</td>
+            <td>Question-and-answer sections written for homeowners so Google Maps and AI tools recommend them first.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <span>Blueprint AI Consulting Co. &bull; blueprintaiconsultingco.com &bull; Local Google &amp; AI Checkup</span>
+    <span class="page-num">PAGE 02 / 03</span>
+  </footer>
+</section>
+
+<!-- ==================== PAGE 3 ==================== -->
+<section class="page">
+  <header class="bp-header bp-header-compact">
+    <div class="brand-row">
+      <div class="brand-lockup">
+        <img class="brand-badge-crest" src="./brand/blueprint-profile-badge.png" alt="Blueprint AI Consulting Co. Seal" />
+        <div>
+          <div class="brand-name" style="font-size: 9.5pt;">Blueprint AI Consulting Co.</div>
+          <div class="brand-sub">Section 03 &bull; Your New Demo &amp; Growth Plan</div>
+        </div>
+      </div>
+      <div class="header-pill">Built &amp; Ready to Preview</div>
+    </div>
+  </header>
+
+  <main class="content">
+    <div>
+      <div class="section-head">
+        <div class="section-title">06. What Blueprint Already Built for You</div>
+        <div class="section-tag">Live Demo Ready on Phone &amp; Computer</div>
+      </div>
+
+      <div class="showcase-split">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-url">blueprintaiconsulting.github.io/tpr-concrete-coatings/</div>
+            <span class="sev-pill sev-ok" style="font-size: 5.8pt; padding: 1px 5px; flex-shrink: 0;">LIVE</span>
+          </div>
+          <div class="browser-img-wrap">
+            <img src="../public/images/og-preview.jpg" alt="TPR Concrete Coatings Blueprint Demo Preview" />
+          </div>
+          <div class="browser-caption">
+            <span><strong>Your Real Brand:</strong> Real TPR swirl logo + Red, White &amp; Blue</span>
+            <span style="color: #059669; font-weight: 700; white-space: nowrap;">Tested on Phone &amp; Desktop</span>
+          </div>
+        </div>
+
+        <div class="card card-muted" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div class="card-head">
+              <span class="card-title">Problems Already Fixed in This Demo</span>
+              <span class="sev-pill sev-ok">Live Now</span>
+            </div>
+            <ul class="bullet-list">
+              <li><strong>Showroom Video Top Section:</strong> Replaces the broken quote box and clutter with clean looping garage video, your 5.0-star (37 reviews) badge, and one-tap Call &amp; Estimate buttons.</li>
+              <li><strong>Before &amp; After Slider + Color Picker:</strong> Lets local homeowners slide across pitted concrete transformations and test out 6 popular flake &amp; solid finishes.</li>
+              <li><strong>2-Day Quality &amp; 15-Year Warranty Proof:</strong> Shows homeowners why your 2-day epoxy + polyaspartic system beats cheap 1-day shortcuts that peel.</li>
+              <li><strong>Fast 3-Step Quote Form &amp; Local FAQ:</strong> Easy phone-friendly estimate drawer (with instant text confirmation preview), town-by-town coverage selector, and clear Google/AI Q&amp;A.</li>
+            </ul>
+          </div>
+          <div style="margin-top: 7px; padding-top: 6px; border-top: 1px solid var(--bp-border); font-size: 7.5pt; color: var(--bp-dark-bg);">
+            <strong>Built for Phones First:</strong> Zero overlapping buttons, big easy-to-tap links, full photo zoom, and a sharp preview card whenever you text the link to a customer.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-head">
+        <div class="section-title">07. More Than Just a Website: Your 3-Part Growth System</div>
+        <div class="section-tag">Turning Searches Into Booked Floors</div>
+      </div>
+
+      <div class="pillar-grid">
+        <div class="pillar-card">
+          <div class="pillar-num">Step 01 &bull; Capture</div>
+          <div class="pillar-title">Faster Quotes &amp; Instant Text-Back</div>
+          <ul>
+            <li>Swap the broken Typeform/UENI forms for a quick 3-step square-footage &amp; color picker made for phone thumbs.</li>
+            <li>Send an automatic confirmation text in under 60 seconds so homeowners know you got their request.</li>
+            <li>Turn on missed-call text-back so leads get a polite text automatically while Mark or Gage are running grinders.</li>
+          </ul>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-num">Step 02 &bull; Show Up First</div>
+          <div class="pillar-title">Google Maps, AI Search &amp; More 5-Star Reviews</div>
+          <ul>
+            <li>Clear up the mix-up between TPR and TSR across Google Business Profile and AI search tools.</li>
+            <li>Build local town pages for Hershey, Hummelstown, Harrisburg, Mechanicsburg &amp; Lebanon jobs.</li>
+            <li>Send simple post-job review texts to grow TPR from <strong>37 &rarr; 100+</strong> five-star Google reviews.</li>
+          </ul>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-num">Step 03 &bull; Close Jobs</div>
+          <div class="pillar-title">Simple Lead Tracker &amp; Follow-Ups</div>
+          <ul>
+            <li>Keep every phone call, estimate form, and garage photo organized in one clean job list.</li>
+            <li>See clearly which towns, finishes, and Google searches actually bring in booked floors.</li>
+            <li>Send friendly 3-day and 14-day quote check-ins automatically so estimates don&rsquo;t fall through the cracks.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-banner">
+      <div>
+        <div class="cta-title">Next Step: 10-Minute Demo Walkthrough &amp; Launch Plan</div>
+        <div class="cta-sub">Open your new demo live on your phone, go over the quick cleanup list for <span class="mono">hiretprcc.com</span> and Google Maps, and put together a simple 90-day plan to keep your schedule booked.</div>
+        <div class="cta-contact-row">blueprintaiconsultingco.com &bull; CoachDrew@blueprintaiconsultingco.com &bull; (717) 347-8749 &bull; York, PA &bull; Serving Central PA</div>
+      </div>
+      <div class="cta-link-box">
+        <span class="cta-link-kicker">View Your Live Demo</span>
+        <span class="cta-link-url">blueprintaiconsulting.github.io/tpr-concrete-coatings/</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <span>Blueprint AI Consulting Co. &bull; CoachDrew@blueprintaiconsultingco.com &bull; (717) 347-8749</span>
+    <span class="page-num">PAGE 03 / 03</span>
+  </footer>
+</section>
+
+</body>
+</html>
