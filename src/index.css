@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+
+  /* Deep Patriot Navy Dark Surfaces (Hue 260 aligned to TPR Royal Blue) */
+  --color-canvas-dark: oklch(0.145 0.025 260);
+  --color-surface-dark: oklch(0.195 0.028 260);
+  --color-elevated-dark: oklch(0.245 0.032 260);
+  --color-border-dark: oklch(0.32 0.030 260);
+
+  /* Crisp White & Cool Concrete Light Surfaces */
+  --color-surface-light: oklch(1 0 0);
+  --color-canvas-light: oklch(0.965 0.004 260);
+  --color-elevated-light: oklch(0.93 0.006 260);
+  --color-border-light: oklch(0.86 0.008 260);
+
+  /* Authentic TPR Red (#d10206) & Royal Blue (#024fc2) Roles */
+  --color-brand: oklch(0.51 0.215 27);
+  --color-brand-hover: oklch(0.44 0.20 27);
+  --color-brand-ink-dark: oklch(0.71 0.19 27);
+  --color-brand-ink-light: oklch(0.47 0.21 27);
+
+  --color-royal: oklch(0.46 0.21 260);
+  --color-royal-hover: oklch(0.39 0.20 260);
+  --color-royal-ink-dark: oklch(0.76 0.14 255);
+  --color-royal-ink-light: oklch(0.42 0.20 260);
+
+  /* Semantic High-Contrast Ink Tokens (WCAG AA+ Verified) */
+  --color-ink-on-dark: oklch(0.98 0.003 260);
+  --color-ink-muted-dark: oklch(0.79 0.012 260);
+  --color-ink-on-light: oklch(0.16 0.025 260);
+  --color-ink-muted-light: oklch(0.38 0.020 260);
+
+  --color-star: oklch(0.80 0.16 80);
+  --color-success: oklch(0.70 0.15 155);
+  --color-danger-ink: oklch(0.74 0.18 25);
+}
+
+:root {
+  --z-sticky: 30;
+  --z-nav: 40;
+  --z-modal-backdrop: 50;
+  --z-modal: 60;
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas-dark);
+    color: var(--color-ink-on-dark);
+    font-kerning: normal;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.text-hero-display {
+  font-size: clamp(2.35rem, 6vw + 0.7rem, 5.5rem);
+  line-height: 0.96;
+  letter-spacing: -0.015em;
+}
+
+.text-section-display {
+  font-size: clamp(2.15rem, 3.6vw + 0.5rem, 3.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+
+.text-sub-display {
+  font-size: clamp(1.375rem, 1.5vw + 0.75rem, 1.875rem);
+  line-height: 1.15;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes drawer-slide-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes finish-fade {
+  from {
+    opacity: 0.55;
+    transform: scale(1.015);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-scroll-runway {
+    min-height: 92vh !important;
+  }
+
+  .hero-sticky-stage {
+    position: relative !important;
+    height: auto !important;
+    min-height: 92vh !important;
+  }
+
+  .hero-bg-dolly,
+  .hero-copy-parallax,
+  .hero-ledger-parallax,
+  .hero-light-sweep {
+    transform: none !important;
+    opacity: 1 !important;
+    will-change: auto !important;
+  }
+
+  .hero-scroll-cue {
+    display: none !important;
+  }
+}
+
+.hero-scroll-runway {
+  position: relative;
+}
+
+.hero-sticky-stage {
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .hero-scroll-runway {
+    min-height: 135vh;
+  }
+
+  .hero-sticky-stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    min-height: 640px;
+  }
+}
+
+.hero-bg-dolly {
+  transform: scale(calc(1 + var(--hero-p, 0) * 0.11))
+    translate3d(0, calc(var(--hero-p, 0) * 3.5%), 0);
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.hero-light-sweep {
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    oklch(0.98 0.01 260 / 0.07) 46%,
+    oklch(0.98 0.01 260 / 0.12) 50%,
+    oklch(0.98 0.01 260 / 0.04) 55%,
+    transparent 78%
+  );
+  transform: translate3d(calc((var(--hero-p, 0) - 0.35) * 38%), calc(var(--hero-p, 0) * -4%), 0);
+  opacity: calc(0.25 + var(--hero-p, 0) * 0.75);
+  will-change: transform, opacity;
+}
+
+.hero-copy-parallax {
+  transform: translate3d(0, calc(var(--hero-p, 0) * -42px), 0);
+  opacity: calc(1 - var(--hero-p, 0) * 0.15);
+  will-change: transform, opacity;
+}
+
+.hero-ledger-parallax {
+  transform: translate3d(0, calc(var(--hero-p, 0) * -14px), 0);
+  will-change: transform;
+}
+
+.hero-progress-fill {
+  transform: scaleX(var(--hero-p, 0));
+  transform-origin: left center;
+  will-change: transform;
+}
+
+.hero-scroll-cue {
+  opacity: clamp(0, calc(1 - var(--hero-p, 0) * 8), 1);
+}
+
+@keyframes scroll-line-drop {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(115%);
+    opacity: 0;
+  }
+}
+
+.animate-scroll-line {
+  animation: scroll-line-drop 1.9s var(--ease-out-expo) infinite;
+}
+
+.animate-hero-rise {
+  animation: hero-rise 520ms var(--ease-out-expo) backwards;
+}
+
+.animate-drawer-in {
+  animation: drawer-slide-in 320ms var(--ease-out-expo) both;
+}
+
+.animate-finish-swap {
+  animation: finish-fade 260ms var(--ease-out-quart) both;
+}
